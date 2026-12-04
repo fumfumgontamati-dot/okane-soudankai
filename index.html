@@ -18,11 +18,12 @@
 body{background-image:radial-gradient(circle at 15% 12%,#fff8d6 0,transparent 32%),radial-gradient(circle at 88% 30%,#ffe3ec 0,transparent 30%)}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
+html{scroll-behavior:smooth}
 body{background-color:var(--bg);color:var(--ink);font:16px/1.7 "Zen Maru Gothic","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;overflow-x:clip;min-height:100vh}
-.wrap{max-width:520px;margin:0 auto;padding:28px 16px 48px}
+.wrap{max-width:960px;margin:0 auto;padding:28px 16px 48px}
 .peek{width:min(250px,62%);aspect-ratio:851/752;margin:0 auto -2px;overflow:hidden;position:relative;z-index:1}
 .peek img{display:block;width:100%;height:auto;clip-path:circle(47.3% at 50% 50%)}
-.card{background:var(--card);border-radius:28px;padding:28px clamp(20px,6vw,36px) 32px;box-shadow:0 2px 0 rgba(0,0,0,.06);position:relative;z-index:2}
+.card{max-width:520px;margin-inline:auto;background:var(--card);border-radius:28px;padding:28px clamp(20px,6vw,36px) 32px;box-shadow:0 2px 0 rgba(0,0,0,.06);position:relative;z-index:2}
 h1{font-size:clamp(32px,9vw,42px);line-height:1.1;letter-spacing:-.01em;margin:0 0 6px;text-align:center;font-weight:900}
 .host{text-align:center;color:var(--sub);margin:0 0 20px}
 .lead{margin:0 0 22px}
@@ -40,6 +41,14 @@ ol span{color:var(--sub);font-size:15px}
 .go:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
 .paw{width:22px;height:22px;fill:currentColor}
 .note{font-size:14px;color:var(--sub);text-align:center;margin:12px 0 0}
+.book{max-width:960px;margin:24px auto 0;background:var(--card);border-radius:28px;padding:24px clamp(12px,3vw,28px) 20px}
+.book h2{text-align:center;font-size:clamp(24px,6vw,30px);margin:0 0 4px}
+.book .sub{text-align:center;color:var(--sub);margin:0 0 16px}
+.frame{border-radius:20px;overflow:hidden;border:3px solid var(--pink);background:#fff}
+.frame iframe{display:block;width:100%;height:760px;border:0}
+@media(max-width:700px){.frame iframe{height:1150px}}
+.alt{text-align:center;font-size:14px;color:var(--sub);margin:12px 0 0}
+.alt a{color:inherit}
 @media(prefers-reduced-motion:reduce){.go{transition:none}.go:hover{transform:none}}
 </style>
 </head>
@@ -62,11 +71,13 @@ ol span{color:var(--sub);font-size:15px}
       <li><div class="num">2</div><div><b>お名前などを入力する</b><span>ご相談したいことや、ご希望の場所もお書きいただけます。</span></div></li>
       <li><div class="num">3</div><div><b>確認メールが届く</b><span>場所は、あらためてご連絡します。</span></div></li>
     </ol>
-    <a class="go" href="https://calendar.app.google/bq6ERsrATHNLx1vN8" target="_blank" rel="noopener">
-      <svg class="paw" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="16" rx="5.5" ry="4.5"/><circle cx="5.5" cy="10" r="2.3"/><circle cx="9.5" cy="6" r="2.3"/><circle cx="14.5" cy="6" r="2.3"/><circle cx="18.5" cy="10" r="2.3"/></svg>
-      ご予約はこちら
-    </a>
-    <p class="note">Googleカレンダーの予約ページがひらきます</p>
+    <a class="go" href="#yoyaku"><svg class="paw" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="16" rx="5.5" ry="4.5"/><circle cx="5.5" cy="10" r="2.3"/><circle cx="9.5" cy="6" r="2.3"/><circle cx="14.5" cy="6" r="2.3"/><circle cx="18.5" cy="10" r="2.3"/></svg>ご予約はこちら</a>
+  </section>
+  <section class="book" id="yoyaku">
+    <h2>🐾 ご予約</h2>
+    <p class="sub">日にちと時間をえらんでください</p>
+    <div class="frame"><iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ32ndrtW57QQLmRzBwvkxVa53oB-EW5akn5CAAFRPQl2_ctwo588eG_y3kSb6onSPYiYwndFJxK?gv=true" title="おかねの相談会のご予約" loading="lazy"></iframe></div>
+    <p class="alt">うまく表示されないときは <a href="https://calendar.app.google/bq6ERsrATHNLx1vN8" target="_blank" rel="noopener">こちら</a> からご予約いただけます</p>
   </section>
 </main>
 </body>
