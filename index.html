@@ -47,6 +47,15 @@ ol span{color:var(--sub);font-size:15px}
 .frame{border-radius:20px;overflow:hidden;border:3px solid var(--pink);background:#fff}
 .frame iframe{display:block;width:100%;height:760px;border:0}
 @media(max-width:700px){.frame iframe{height:1150px}}
+.garden{position:relative;padding:22px 14px}
+.garden .frame{position:relative;z-index:1}
+.fl{position:absolute;z-index:2;pointer-events:none}
+.fl svg{display:block;width:100%;height:100%}
+.vine{position:absolute;left:8%;right:8%;top:0;height:34px;display:flex;justify-content:space-between;z-index:2;pointer-events:none}
+.vine svg{width:26px;height:26px;flex:none}
+.vine svg:nth-child(odd){transform:translateY(6px)}
+.vine.bot{top:auto;bottom:0}
+@media(max-width:600px){.vine svg:nth-child(n+6){display:none}}
 .alt{text-align:center;font-size:14px;color:var(--sub);margin:12px 0 0}
 .alt a{color:inherit}
 @media(prefers-reduced-motion:reduce){.go{transition:none}.go:hover{transform:none}}
@@ -72,9 +81,10 @@ ol span{color:var(--sub);font-size:15px}
     </ol>
   </section>
   <section class="book" id="yoyaku">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="fp" viewBox="-20 -20 40 40"><g fill="#ff9fb2"><circle cx="0" cy="-10" r="8"/><circle cx="9.5" cy="-3" r="8"/><circle cx="6" cy="8.5" r="8"/><circle cx="-6" cy="8.5" r="8"/><circle cx="-9.5" cy="-3" r="8"/></g><circle r="5.5" fill="#ffd66b"/></symbol><symbol id="fy" viewBox="-20 -20 40 40"><g fill="#ffd66b"><circle cx="0" cy="-10" r="8"/><circle cx="9.5" cy="-3" r="8"/><circle cx="6" cy="8.5" r="8"/><circle cx="-6" cy="8.5" r="8"/><circle cx="-9.5" cy="-3" r="8"/></g><circle r="5.5" fill="#ff8fa6"/></symbol><symbol id="fw" viewBox="-20 -20 40 40"><g fill="#ffffff" stroke="#ffc2cf" stroke-width="1.5"><circle cx="0" cy="-10" r="8"/><circle cx="9.5" cy="-3" r="8"/><circle cx="6" cy="8.5" r="8"/><circle cx="-6" cy="8.5" r="8"/><circle cx="-9.5" cy="-3" r="8"/></g><circle r="5.5" fill="#ffd66b"/></symbol><symbol id="lf" viewBox="-20 -20 40 40"><path d="M-14 6C-8-10 8-12 16-14C12-4 4 10-14 6Z" fill="#9fd8a8"/></symbol></defs></svg>
     <h2>🐾 ご予約</h2>
     <p class="sub">日にちと時間をえらんでください</p>
-    <div class="frame"><iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ32ndrtW57QQLmRzBwvkxVa53oB-EW5akn5CAAFRPQl2_ctwo588eG_y3kSb6onSPYiYwndFJxK?gv=true" title="くらしのそなえ相談のご予約" loading="lazy"></iframe></div>
+    <div class="garden"><div class="vine"><svg><use href="#fp"/></svg><svg><use href="#fy"/></svg><svg><use href="#fw"/></svg><svg><use href="#fp"/></svg><svg><use href="#fy"/></svg><svg><use href="#fw"/></svg><svg><use href="#fp"/></svg><svg><use href="#fy"/></svg><svg><use href="#fw"/></svg></div><div class="vine bot"><svg><use href="#fp"/></svg><svg><use href="#fy"/></svg><svg><use href="#fw"/></svg><svg><use href="#fp"/></svg><svg><use href="#fy"/></svg><svg><use href="#fw"/></svg><svg><use href="#fp"/></svg><svg><use href="#fy"/></svg><svg><use href="#fw"/></svg></div><div class="fl" style="left:-6px;top:-6px;width:56px;height:56px"><svg><use href="#fp"/></svg></div><div class="fl" style="left:30px;top:-12px;width:30px;height:30px"><svg><use href="#lf"/></svg></div><div class="fl" style="right:-6px;top:-6px;width:56px;height:56px"><svg><use href="#fy"/></svg></div><div class="fl" style="right:34px;top:-10px;width:28px;height:28px"><svg><use href="#lf"/></svg></div><div class="fl" style="left:-6px;bottom:-6px;width:52px;height:52px"><svg><use href="#fy"/></svg></div><div class="fl" style="right:-6px;bottom:-6px;width:52px;height:52px"><svg><use href="#fp"/></svg></div><div class="fl" style="left:-10px;top:45%;width:40px;height:40px"><svg><use href="#fw"/></svg></div><div class="fl" style="right:-10px;top:55%;width:40px;height:40px"><svg><use href="#fw"/></svg></div><div class="frame"><iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ32ndrtW57QQLmRzBwvkxVa53oB-EW5akn5CAAFRPQl2_ctwo588eG_y3kSb6onSPYiYwndFJxK?gv=true" title="くらしのそなえ相談のご予約" loading="lazy"></iframe></div></div>
     <p class="alt">うまく表示されないときは <a href="https://calendar.app.google/bq6ERsrATHNLx1vN8" target="_blank" rel="noopener">こちら</a> からご予約いただけます</p>
   </section>
 </main>
